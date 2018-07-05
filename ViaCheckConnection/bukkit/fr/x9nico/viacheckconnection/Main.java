@@ -63,7 +63,7 @@ public class Main extends JavaPlugin implements Listener{
 	@EventHandler
 	public void join(PlayerJoinEvent e){
 		Player p = e.getPlayer();
-		ProtocolVersion version = ProtocolVersion.getProtocol(Via.getAPI().getPlayerVersion(UUID.randomUUID()));
+		ProtocolVersion version = ProtocolVersion.getProtocol(Via.getAPI().getPlayerVersion(p.getUniqueId()));
 		
 		String configMessage = getConfig().getString(version.getName(), DEFAULT_MESSAGE);
 		configMessage = ChatColor.translateAlternateColorCodes('&', String.format(configMessage, version.getName()));
