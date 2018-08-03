@@ -15,7 +15,7 @@ public class Main extends JavaPlugin implements Listener{
 
 	FileConfiguration config;
 
-	private finsl String DEFAULT_MESSAGE = "&6[ViaCheck] &rYou are connected to the server with version &b&o%s";
+	private final String DEFAULT_MESSAGE = "&6[ViaCheck] &rYou are connected to the server with version &b&o%s";
 	
 	@Override
 	public void onEnable() {
