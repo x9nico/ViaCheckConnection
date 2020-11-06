@@ -13,8 +13,8 @@ import us.myles.ViaVersion.api.protocol.ProtocolVersion;
 
 public class Main extends JavaPlugin implements Listener {
 
-    static Main instance;
-    FileConfiguration config;
+    private static Main instance;
+    private FileConfiguration config;
 
     public static Main getInstance() {
         return instance;
