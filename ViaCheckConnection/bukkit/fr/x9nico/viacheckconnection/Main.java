@@ -110,6 +110,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if (Bukkit.getVersion().contains("1.9")) {
             if (Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_9.getId()) {
@@ -170,6 +172,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if (Bukkit.getVersion().contains("1.10")) {
             if (Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_10.getId()) {
@@ -222,6 +226,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if (Bukkit.getVersion().contains("1.11")) {
             if (Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_11.getId()) {
@@ -272,6 +278,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if (Bukkit.getVersion().contains("1.12")) {
             if (Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_12.getId()) {
@@ -318,6 +326,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if (Bukkit.getVersion().contains("1.13")) {
             if (Via.getAPI().getPlayerVersion(p) == ProtocolVersion.unknown.getId()) {
@@ -358,6 +368,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if (Bukkit.getVersion().contains("1.14")) {
             if (Via.getAPI().getPlayerVersion(p) == ProtocolVersion.unknown.getId()) {
@@ -390,6 +402,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if(Bukkit.getVersion().contains("1.15")){
             if (Via.getAPI().getPlayerVersion(p) == ProtocolVersion.unknown.getId()) {
@@ -458,6 +472,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         } else if(Bukkit.getVersion().contains("1.16")){
             if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16.getId()){
@@ -470,6 +486,8 @@ public class Main extends JavaPlugin implements Listener {
                 p.sendMessage(getConfig().getString("v1_16_3").replace("&", "§"));
             } else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
                 p.sendMessage(getConfig().getString("v1_16_4").replace("&", "§"));
+            }  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+                p.sendMessage(getConfig().getString("v1_17").replace("&", "§"));
             }
         }
     }

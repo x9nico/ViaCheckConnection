@@ -130,6 +130,8 @@ public class Bungee extends Plugin implements Listener{
 				p.sendMessage(new TextComponent(config.getString("v1_16_3").replace("&", "§")));
 			}  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
 				p.sendMessage(new TextComponent(config.getString("v1_16_4").replace("&", "§")));
+			}else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+				p.sendMessage(new TextComponent(config.getString("v1_17").replace("&", "§")));
 			}
 		} else {
 			if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_8.getId()){
@@ -188,6 +190,8 @@ public class Bungee extends Plugin implements Listener{
 				p.sendMessage(new TextComponent(config.getString("v1_16_3").replace("&", "§")));
 			}  else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_16_4.getId()){
 				p.sendMessage(new TextComponent(config.getString("v1_16_4").replace("&", "§")));
+			} else if(Via.getAPI().getPlayerVersion(p) == ProtocolVersion.v1_17.getId()){
+				p.sendMessage(new TextComponent(config.getString("v1_17").replace("&", "§")));
 			}
 		}
 	}
