@@ -1,9 +1,0 @@
-main: fr.x9nico.viacheckconnection.Main
-name: ViaCheckConnection
-author: x9nico
-version: 1.2.21
-depend: [ViaVersion]
-description: Send a message with the name of the version you are connected from the server
-commands:
-   viacheck:
-     description: ViaCheck commands

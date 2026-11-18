@@ -1,0 +1,16 @@
+name: ViaCheckConnection
+version: '${project.version}'
+main: fr.x9nico.viacheckconnection.paper.ViaCheckPaperPlugin
+api-version: '1.21'
+author: x9nico
+description: Sends players a message based on their Minecraft client version.
+depend: [ViaVersion]
+commands:
+  viacheck:
+    description: Reloads the ViaCheckConnection configuration.
+    usage: /viacheck reload
+    permission: viacheck.use
+permissions:
+  viacheck.use:
+    description: Allows reloading the ViaCheckConnection configuration.
+    default: op

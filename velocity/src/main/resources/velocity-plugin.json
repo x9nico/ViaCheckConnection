@@ -1,0 +1,9 @@
+{
+  "id": "viacheckconnection",
+  "name": "ViaCheckConnection",
+  "version": "${project.version}",
+  "description": "Sends a message based on the player's Minecraft protocol.",
+  "authors": ["x9nico"],
+  "dependencies": [{"id": "viaversion", "optional": false}],
+  "main": "fr.x9nico.viacheckconnection.velocity.VelocityConnectionPlugin"
+}

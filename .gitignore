@@ -1,19 +1,18 @@
+# Maven and local build output
+target/
 *.class
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
 *.ear
+out/
+bin/
+
+# IDE files
+.idea/
+.settings/
 *.iml
 .project
 .classpath
-out/
-.idea/*
-.settings/*
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# JVM crash logs
 hs_err_pid*
-/bin/

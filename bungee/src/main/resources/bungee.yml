@@ -1,0 +1,6 @@
+name: ViaCheckConnection
+main: fr.x9nico.viacheckconnection.bungee.BungeeConnectionPlugin
+version: ${project.version}
+author: x9nico
+description: Sends a message based on the player's Minecraft protocol.
+softDepends: [ViaVersion]

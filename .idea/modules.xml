@@ -2,8 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/ViaCheck.iml" filepath="$PROJECT_DIR$/ViaCheck.iml" />
-      <module fileurl="file://$PROJECT_DIR$/ViaCheckConnection/ViaCheckConnection.iml" filepath="$PROJECT_DIR$/ViaCheckConnection/ViaCheckConnection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bungee/viacheckconnection-bungee.iml" filepath="$PROJECT_DIR$/bungee/viacheckconnection-bungee.iml" />
+      <module fileurl="file://$PROJECT_DIR$/paper/viacheckconnection-paper.iml" filepath="$PROJECT_DIR$/paper/viacheckconnection-paper.iml" />
+      <module fileurl="file://$PROJECT_DIR$/velocity/viacheckconnection-velocity.iml" filepath="$PROJECT_DIR$/velocity/viacheckconnection-velocity.iml" />
     </modules>
   </component>
 </project>
