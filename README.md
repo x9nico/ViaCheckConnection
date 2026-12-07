@@ -1,6 +1,8 @@
 # ViaCheckConnection
 
-ViaCheckConnection sends players a configurable message based on their Minecraft Java client protocol. Version 2.0.0 covers release protocols from 1.7.2 through 26.3 and provides plugins for Paper, BungeeCord, and Velocity. Maven generates the protocol table from the ViaVersion registry for Java Edition.
+ViaCheckConnection sends players a configurable message based on their Minecraft Java client protocol. The plugin covers release protocols from 1.7.2 through 26.3 and provides builds for Paper, BungeeCord, and Velocity. Maven generates the protocol table from the ViaVersion registry for Java Edition.
+
+The 2.0.1 development build includes a configurable message for Minecraft 26.4 and its expected release protocol, 778. A 26.4 connection requires compatible server or proxy software and, where ViaVersion handles detection, a ViaVersion build that can report the client's protocol. [Velocity's 26.4 work](https://github.com/PaperMC/Velocity/pull/1913)
 
 ## Build
 
@@ -8,9 +10,9 @@ Use JDK 25 and run the Maven Wrapper from the project root. On Windows, run `.\m
 
 | Platform | Plugin JAR |
 | --- | --- |
-| Paper | `paper/target/viacheckconnection-paper-2.0.0.jar` |
-| BungeeCord | `bungee/target/viacheckconnection-bungee-2.0.0.jar` |
-| Velocity | `velocity/target/viacheckconnection-velocity-2.0.0.jar` |
+| Paper | `paper/target/viacheckconnection-paper-2.0.1-SNAPSHOT.jar` |
+| BungeeCord | `bungee/target/viacheckconnection-bungee-2.0.1-SNAPSHOT.jar` |
+| Velocity | `velocity/target/viacheckconnection-velocity-2.0.1-SNAPSHOT.jar` |
 
 ## Install
 

@@ -1,4 +1,4 @@
-# Welcome messages for Minecraft Java Edition clients, from 1.7.2 through 26.3.
+# Welcome messages for Minecraft Java Edition clients, from 1.7.2 through 26.4.
 # Each key covers one network protocol. Patches sharing a protocol use the same message.
 # An alternate patch key can be used instead, e.g. v1_20_4 in place of v1_20_3.
 # If both are present, the key listed here takes precedence. v1_9 is an alias for v1_9_0.
@@ -57,4 +57,5 @@ v1_21_11: "&6[ViaCheck] &rYou are connected to the server with version &b&o1.21.
 v26_1: "&6[ViaCheck] &rYou are connected to the server with version &b&o26.1–26.1.2"
 v26_2: "&6[ViaCheck] &rYou are connected to the server with version &b&o26.2"
 v26_3: "&6[ViaCheck] &rYou are connected to the server with version &b&o26.3"
+v26_4: "&6[ViaCheck] &rYou are connected to the server with version &b&o26.4"
 unknown_version: "&6[ViaCheck] &cERROR! &rYou are using an unknown version of Minecraft. Please report this bug!"

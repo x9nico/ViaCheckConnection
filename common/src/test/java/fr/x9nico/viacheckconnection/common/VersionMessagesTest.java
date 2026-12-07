@@ -21,6 +21,7 @@ class VersionMessagesTest {
     private static final int PROTOCOL_1_9 = 107;
     private static final int PROTOCOL_1_16_1 = 736;
     private static final int PROTOCOL_26_3 = 777;
+    private static final int EXPECTED_PROTOCOL_26_4 = 778;
     private static final int UNKNOWN_PROTOCOL = Integer.MAX_VALUE;
 
     @TempDir
@@ -52,6 +53,23 @@ class VersionMessagesTest {
         messages.reload();
 
         assertEquals("Preferred message", messages.messageForProtocol(PROTOCOL_1_9).orElseThrow());
+    }
+
+    @Test
+    void resolvesThe26_4MessageForExistingConfigurations() throws IOException {
+        Path config = directory.resolve("config.yml");
+        String existingConfig = "unknown_version: 'Custom fallback'\n";
+        Files.writeString(config, existingConfig);
+        VersionMessages messages = new VersionMessages(directory);
+
+        assertTrue(messages.messageForProtocol(EXPECTED_PROTOCOL_26_4).orElseThrow().endsWith("26.4"));
+        assertEquals(existingConfig, Files.readString(config));
+
+        Files.writeString(config, existingConfig + "v26_4: 'Welcome to 26.4'\n");
+        messages.reload();
+
+        assertEquals("Welcome to 26.4", messages.messageForProtocol(EXPECTED_PROTOCOL_26_4).orElseThrow());
+        assertEquals("Custom fallback", messages.messageForProtocol(UNKNOWN_PROTOCOL).orElseThrow());
     }
 
     @Test
